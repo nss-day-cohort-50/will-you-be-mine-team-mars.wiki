@@ -12,3 +12,4 @@
 * Display alongside available resources after governor is selected
 
 ## Chosen Minerals
+* Within it's own box
