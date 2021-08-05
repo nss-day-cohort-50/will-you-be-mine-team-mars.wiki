@@ -4,8 +4,8 @@
 * Who wants to cover what part?
 * 
 
-##Styling Requirements
-## [Module Display](https://github.com/nss-day-cohort-50/will-you-be-mine-team-mars/wiki/Module-Display)
+## Styling Requirements
+### [Module Display Requirements](https://github.com/nss-day-cohort-50/will-you-be-mine-team-mars/wiki/Module-Display)
 
 ### First Steps:
 * ~~Night mode in css~~ 
