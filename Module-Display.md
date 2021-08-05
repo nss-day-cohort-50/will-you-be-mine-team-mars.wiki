@@ -6,7 +6,7 @@
 
 # Minerals
 
-* Displayed on a drop down menue
+* Displayed on a drop down menu
 
 # Available Resources for Colonies
 * Display alongside available resources after governor is selected
