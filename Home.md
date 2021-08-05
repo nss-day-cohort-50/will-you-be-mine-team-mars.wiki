@@ -5,9 +5,9 @@
 * 
 
 ## Styling Requirements
-### [Module Display Requirements](https://github.com/nss-day-cohort-50/will-you-be-mine-team-mars/wiki/Module-Display)
+### * [Module Display Requirements](https://github.com/nss-day-cohort-50/will-you-be-mine-team-mars/wiki/Module-Display)
 
-\pagebreak
+
 
 ### First Steps:
 * ~~Night mode in css~~ 
