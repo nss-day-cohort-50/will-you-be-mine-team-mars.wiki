@@ -5,7 +5,7 @@
 * 
 
 ### First Steps:
-* Night mode in css 
+* ~~Night mode in css~~ 
 * ~~Database input~~
 * Interpolation on WillYouBeMine.js
   - Build out sections with class and ids for flexbox styling
