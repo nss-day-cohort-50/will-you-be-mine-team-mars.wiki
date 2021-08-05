@@ -1,4 +1,4 @@
-### Planning Ticket:
+### Planning Page:
 * What's needed? (Wireframe and PO instructions)
 * Where will the modules display on page?
 * Who wants to cover what part?
@@ -6,10 +6,10 @@
 
 ### First Steps:
 * Night mode in css 
-* Database input
+* ~~Database input~~
 * Interpolation on WillYouBeMine.js
   - Build out sections with class and ids for flexbox styling
-* HTML render on main.js
+* ~~HTML render on main.js~~
 
 ### Second Steps:
 * build get and set in database 
