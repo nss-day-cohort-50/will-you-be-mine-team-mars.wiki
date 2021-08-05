@@ -1,14 +1,14 @@
-# Facilities
+## Facilities
 * Displayed with an individual button for each facility
 
-# Governors
+## Governors
 * Displayed on a drop-down menue
 
-# Minerals
+## Minerals
 
 * Displayed on a drop down menu
 
-# Available Resources for Colonies
+## Available Resources for Colonies
 * Display alongside available resources after governor is selected
 
 ## Chosen Minerals
