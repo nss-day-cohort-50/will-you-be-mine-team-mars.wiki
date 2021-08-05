@@ -7,14 +7,14 @@
 ### First Steps:
 * ~~Night mode in css~~ 
 * ~~Database input~~
-* Interpolation on WillYouBeMine.js
+* ~~Interpolation on WillYouBeMine.js~~
   - Build out sections with class and ids for flexbox styling
 * ~~HTML render on main.js~~
 
 ### Second Steps:
-* build get and set in database 
-* place known needed @imports on modules
-* Build interpolation and export from modules to WYBM.js
+* ~~build get and set in database~~ 
+* ~~place known needed @imports on modules~~
+* ~~Build interpolation and export from modules to WYBM.js~~
   - Drop down menus/buttons
 * Debug and check display of html 
 
