@@ -21,11 +21,15 @@
 * ~~place known needed @imports on modules~~
 * ~~Build interpolation and export from modules to WYBM.js~~
   - Drop down menus/buttons
-* Debug and check display of html 
+* ~~Debug and check display of html~~ 
 
 ### Third Steps
+* Selected Minerals Box needs built 
+* Facility Buttons need built to include minerals available at each
+*
 * Functionality of each module
-  -  active/inactive state of buttons and dropdowns
+  - Drop down needs to reflect "null" or "select" before it is clicked
+  - active/inactive state of buttons and dropdowns
   - available/unavailable state of minerals
   - active/inactive state of governors 
 
